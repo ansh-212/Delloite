@@ -1,0 +1,279 @@
+{
+  "standard": "ISO 37001:2016",
+  "title": "Anti-Bribery Management Systems",
+  "version": "1.0",
+  "lastUpdated": "2026-03-11",
+  "clauses": [
+    {
+      "id": "4.1",
+      "clause": "Understanding the organization and its context",
+      "description": "The organization shall determine external and internal issues relevant to its purpose and that affect its ability to achieve the objectives of its ABMS.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["context", "external issues", "internal issues", "organization", "stakeholders", "environment"],
+      "remediationGuidance": "Document all internal and external factors affecting bribery risk, including regulatory environment, industry sector, and organizational culture."
+    },
+    {
+      "id": "4.2",
+      "clause": "Understanding the needs and expectations of stakeholders",
+      "description": "The organization shall determine stakeholders relevant to the ABMS and their requirements.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["stakeholders", "interested parties", "requirements", "expectations", "needs"],
+      "remediationGuidance": "Identify all stakeholders (regulators, employees, business associates, shareholders) and document their anti-bribery expectations."
+    },
+    {
+      "id": "4.3",
+      "clause": "Determining the scope of the ABMS",
+      "description": "The organization shall determine the boundaries and applicability of the ABMS.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["scope", "boundaries", "applicability", "ABMS", "management system"],
+      "remediationGuidance": "Define and document the scope of the anti-bribery management system, including organizational units, activities, and locations covered."
+    },
+    {
+      "id": "4.4",
+      "clause": "Anti-bribery management system",
+      "description": "The organization shall establish, implement, maintain and continually improve an ABMS.",
+      "required": true,
+      "weight": 3,
+      "keywords": ["management system", "establish", "implement", "maintain", "improve", "ABMS", "anti-bribery"],
+      "remediationGuidance": "Establish a formal ABMS with documented processes, roles, and continuous improvement mechanisms."
+    },
+    {
+      "id": "4.5",
+      "clause": "Bribery risk assessment",
+      "description": "The organization shall perform regular bribery risk assessments identifying, analyzing, and evaluating bribery risks.",
+      "required": true,
+      "weight": 3,
+      "keywords": ["risk assessment", "bribery risk", "risk identification", "risk analysis", "risk evaluation", "risk register"],
+      "remediationGuidance": "Conduct and document a comprehensive bribery risk assessment covering all business activities, geographies, and third-party relationships."
+    },
+    {
+      "id": "5.1",
+      "clause": "Leadership and commitment",
+      "description": "Top management shall demonstrate leadership and commitment with respect to the ABMS.",
+      "required": true,
+      "weight": 3,
+      "keywords": ["leadership", "commitment", "top management", "governance", "board", "senior management", "tone from the top"],
+      "remediationGuidance": "Ensure top management visibly endorses and actively supports the ABMS, including allocation of resources and regular review."
+    },
+    {
+      "id": "5.2",
+      "clause": "Anti-bribery policy",
+      "description": "Top management shall establish an anti-bribery policy that is appropriate to the organization.",
+      "required": true,
+      "weight": 3,
+      "keywords": ["policy", "anti-bribery policy", "zero tolerance", "bribery policy", "code of conduct"],
+      "remediationGuidance": "Develop and communicate a formal anti-bribery policy that prohibits bribery, is endorsed by top management, and is accessible to all personnel."
+    },
+    {
+      "id": "5.3",
+      "clause": "Organizational roles, responsibilities and authorities",
+      "description": "Top management shall assign roles, responsibilities and authorities for the ABMS.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["roles", "responsibilities", "authorities", "compliance officer", "compliance function", "accountability"],
+      "remediationGuidance": "Appoint a compliance function/officer, define roles and responsibilities for ABMS implementation, and communicate them across the organization."
+    },
+    {
+      "id": "6.1",
+      "clause": "Actions to address risks and opportunities",
+      "description": "The organization shall plan actions to address bribery risks and opportunities for improvement.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["risk mitigation", "controls", "opportunities", "action plan", "risk treatment", "preventive measures"],
+      "remediationGuidance": "Develop and document action plans to mitigate identified bribery risks, including specific controls and timelines."
+    },
+    {
+      "id": "6.2",
+      "clause": "Anti-bribery objectives and planning",
+      "description": "The organization shall establish anti-bribery objectives at relevant functions and levels.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["objectives", "targets", "goals", "planning", "KPIs", "metrics", "measurable"],
+      "remediationGuidance": "Set measurable anti-bribery objectives aligned with the policy, and create plans to achieve them with clear responsibilities and timelines."
+    },
+    {
+      "id": "7.1",
+      "clause": "Resources",
+      "description": "The organization shall determine and provide resources needed for the ABMS.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["resources", "budget", "funding", "staffing", "personnel", "infrastructure"],
+      "remediationGuidance": "Allocate adequate financial, human, and technological resources to implement and maintain the ABMS effectively."
+    },
+    {
+      "id": "7.2",
+      "clause": "Competence",
+      "description": "The organization shall determine necessary competence for persons doing work under its control that affects ABMS performance.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["competence", "skills", "qualifications", "training needs", "capability", "expertise"],
+      "remediationGuidance": "Assess competency requirements for all ABMS-related roles and ensure personnel have appropriate qualifications and skills."
+    },
+    {
+      "id": "7.3",
+      "clause": "Awareness and training",
+      "description": "Persons shall be aware of the anti-bribery policy, their contribution to the ABMS effectiveness, and consequences of non-compliance.",
+      "required": true,
+      "weight": 3,
+      "keywords": ["awareness", "training", "education", "communication", "e-learning", "workshops", "induction"],
+      "remediationGuidance": "Implement a comprehensive anti-bribery training program with regular sessions, track completion rates, and test understanding."
+    },
+    {
+      "id": "7.4",
+      "clause": "Communication",
+      "description": "The organization shall determine internal and external communications relevant to the ABMS.",
+      "required": true,
+      "weight": 1,
+      "keywords": ["communication", "internal communication", "external communication", "reporting", "disclosure"],
+      "remediationGuidance": "Establish formal communication channels for ABMS-related matters, including internal reporting lines and external disclosures."
+    },
+    {
+      "id": "7.5",
+      "clause": "Documented information",
+      "description": "The ABMS shall include documented information required by this standard and determined as necessary.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["documentation", "records", "documented information", "document control", "record keeping", "evidence"],
+      "remediationGuidance": "Maintain comprehensive documentation of all ABMS components, including policies, procedures, risk assessments, and training records."
+    },
+    {
+      "id": "8.1",
+      "clause": "Due diligence",
+      "description": "The organization shall assess the nature and extent of bribery risks related to specific transactions, projects, activities, business associates and personnel.",
+      "required": true,
+      "weight": 3,
+      "keywords": ["due diligence", "third party", "business associates", "vendors", "suppliers", "partners", "KYC", "background checks"],
+      "remediationGuidance": "Implement risk-based due diligence procedures for all business associates, including enhanced due diligence for high-risk relationships."
+    },
+    {
+      "id": "8.2",
+      "clause": "Financial controls",
+      "description": "The organization shall implement financial controls to manage bribery risk.",
+      "required": true,
+      "weight": 3,
+      "keywords": ["financial controls", "payments", "approvals", "authorization", "accounting", "audit trail", "segregation of duties"],
+      "remediationGuidance": "Establish financial controls including approval thresholds, segregation of duties, and audit trails for all transactions."
+    },
+    {
+      "id": "8.3",
+      "clause": "Non-financial controls",
+      "description": "The organization shall implement non-financial controls to manage bribery risk.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["non-financial controls", "gifts", "hospitality", "donations", "sponsorships", "political contributions", "facilitation payments"],
+      "remediationGuidance": "Develop policies and controls for gifts, hospitality, donations, sponsorships, and other non-financial activities that may pose bribery risks."
+    },
+    {
+      "id": "8.4",
+      "clause": "Anti-bribery commitments by controlled organizations and business associates",
+      "description": "The organization shall apply anti-bribery controls to entities it controls and to business associates posing more than a low risk of bribery.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["controlled organizations", "subsidiaries", "business associates", "contractual controls", "anti-bribery clauses"],
+      "remediationGuidance": "Include anti-bribery clauses in contracts with business associates and ensure controlled organizations implement equivalent controls."
+    },
+    {
+      "id": "8.5",
+      "clause": "Gifts, hospitality, donations and similar benefits",
+      "description": "The organization shall implement procedures to prevent bribery through gifts, hospitality, donations and similar benefits.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["gifts", "hospitality", "donations", "entertainment", "benefits", "thresholds", "approval process"],
+      "remediationGuidance": "Establish clear thresholds, approval processes, and registers for gifts, hospitality, and donations to prevent bribery."
+    },
+    {
+      "id": "8.6",
+      "clause": "Managing inadequacy of anti-bribery controls",
+      "description": "Procedures to address situations where adequate controls cannot be applied.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["inadequacy", "residual risk", "compensating controls", "risk acceptance", "escalation"],
+      "remediationGuidance": "Define escalation procedures for situations where adequate anti-bribery controls cannot be implemented, including senior management approval."
+    },
+    {
+      "id": "8.7",
+      "clause": "Raising concerns",
+      "description": "The organization shall have procedures to encourage and enable reporting of bribery and ABMS violations.",
+      "required": true,
+      "weight": 3,
+      "keywords": ["whistleblowing", "reporting", "hotline", "concerns", "speak up", "anonymous reporting", "retaliation protection"],
+      "remediationGuidance": "Implement confidential reporting channels (e.g., whistleblower hotline) with anti-retaliation protections and clear procedures."
+    },
+    {
+      "id": "8.8",
+      "clause": "Investigation and dealing with bribery",
+      "description": "The organization shall have procedures for investigating and dealing with bribery incidents.",
+      "required": true,
+      "weight": 3,
+      "keywords": ["investigation", "incidents", "disciplinary", "sanctions", "remediation", "corrective action", "case management"],
+      "remediationGuidance": "Establish investigation procedures for suspected bribery, including clear protocols for evidence preservation, disciplinary actions, and regulatory reporting."
+    },
+    {
+      "id": "8.9",
+      "clause": "Human resources controls",
+      "description": "HR procedures shall support the ABMS including recruitment, performance evaluation, and disciplinary processes.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["HR", "human resources", "recruitment", "screening", "performance", "disciplinary", "employment"],
+      "remediationGuidance": "Integrate anti-bribery requirements into HR processes including pre-employment screening, performance evaluations, and disciplinary procedures."
+    },
+    {
+      "id": "9.1",
+      "clause": "Monitoring, measurement, analysis and evaluation",
+      "description": "The organization shall determine what needs to be monitored and measured for ABMS effectiveness.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["monitoring", "measurement", "KPIs", "metrics", "evaluation", "effectiveness", "performance indicators"],
+      "remediationGuidance": "Define KPIs and metrics for ABMS effectiveness, implement regular monitoring, and analyze results for continuous improvement."
+    },
+    {
+      "id": "9.2",
+      "clause": "Internal audit",
+      "description": "The organization shall conduct internal audits at planned intervals to assess ABMS conformity and effectiveness.",
+      "required": true,
+      "weight": 3,
+      "keywords": ["internal audit", "audit program", "audit findings", "audit schedule", "independent review", "assurance"],
+      "remediationGuidance": "Establish an internal audit program for the ABMS with qualified auditors, regular schedule, and formal reporting of findings."
+    },
+    {
+      "id": "9.3",
+      "clause": "Management review",
+      "description": "Top management shall review the ABMS at planned intervals to ensure its continuing suitability, adequacy and effectiveness.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["management review", "board review", "governance review", "periodic review", "top management review"],
+      "remediationGuidance": "Conduct regular management reviews of the ABMS with documented inputs, outputs, and decisions for continual improvement."
+    },
+    {
+      "id": "9.4",
+      "clause": "Compliance function review",
+      "description": "The anti-bribery compliance function shall review the ABMS on an ongoing basis.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["compliance function", "compliance review", "compliance officer", "ongoing review", "compliance monitoring"],
+      "remediationGuidance": "Ensure the compliance function conducts ongoing reviews of ABMS implementation, reports to governance body, and recommends improvements."
+    },
+    {
+      "id": "10.1",
+      "clause": "Nonconformity and corrective action",
+      "description": "When a nonconformity or bribery incident occurs, the organization shall react, evaluate, and implement corrective actions.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["nonconformity", "corrective action", "root cause", "improvement", "remediation", "lessons learned"],
+      "remediationGuidance": "Implement formal procedures for identifying nonconformities, conducting root cause analysis, and tracking corrective actions to completion."
+    },
+    {
+      "id": "10.2",
+      "clause": "Continual improvement",
+      "description": "The organization shall continually improve the suitability, adequacy and effectiveness of the ABMS.",
+      "required": true,
+      "weight": 2,
+      "keywords": ["continual improvement", "continuous improvement", "maturity", "enhancement", "optimization", "best practices"],
+      "remediationGuidance": "Establish mechanisms for continual ABMS improvement, including trend analysis, benchmarking, and integration of lessons learned."
+    }
+  ]
+}
+
